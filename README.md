@@ -45,7 +45,7 @@ public class Pranit extends Developer {
 | 🤝 Looking to Collaborate | Open-source projects in security, DevSecOps, or backend |
 | 💬 Ask Me About | Java, AWS, Linux, Docker, Risk Frameworks, Secure SDLC |
 | 📫 Reach Me At | kpranit2105@gmail.com |
-| 🌐 Portfolio | [www.kpranitgrc.com]((https://kpranitgrc.com/)) |
+| 🌐 Portfolio | [kpranitgrc.com](https://kpranitgrc.com/) |
 
 ---
 
